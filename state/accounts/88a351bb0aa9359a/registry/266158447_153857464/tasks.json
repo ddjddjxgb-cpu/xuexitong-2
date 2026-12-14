@@ -1,0 +1,2678 @@
+{
+  "1222249861:other": {
+    "task_id": "1222249861:other",
+    "chapter_id": "1222249861",
+    "title": "项目1 导入",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801252+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801257+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801261+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801261+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 0,
+    "_cell_idx": 0,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249865": {
+    "task_id": "1222249865",
+    "chapter_id": "1222249865",
+    "title": "任务1.1 触摸无处不在的信息元素",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T09:47:00.546708+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T09:47:00.546708+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "e14e77c930336fd30320e70f7b8f5e1f"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:47:00.546715+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801272+00:00",
+    "updated_at_utc": "2026-12-14T09:47:00.546708+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T09:47:00.546708+00:00",
+    "last_started_at": "2026-12-14T09:47:00.546708+00:00",
+    "last_finished_at": "2026-12-14T09:47:00.546708+00:00",
+    "last_success_at_utc": "2026-12-14T09:47:00.546708+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 1,
+    "_cell_idx": 1,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249865:video2": {
+    "task_id": "1222249865:video2",
+    "chapter_id": "1222249865",
+    "title": "任务1.1 触摸无处不在的信息元素",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T09:54:59.708104+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T09:54:59.708104+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "844e2b0fd3f4574048d0168aab1c06dd"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:54:59.708111+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801283+00:00",
+    "updated_at_utc": "2026-12-14T09:54:59.708104+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T09:54:59.708104+00:00",
+    "last_started_at": "2026-12-14T09:54:59.708104+00:00",
+    "last_finished_at": "2026-12-14T09:54:59.708104+00:00",
+    "last_success_at_utc": "2026-12-14T09:54:59.708104+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 1,
+    "_cell_idx": 1,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249865:other": {
+    "task_id": "1222249865:other",
+    "chapter_id": "1222249865",
+    "title": "任务1.1 触摸无处不在的信息元素",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801286+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801288+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801289+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801289+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 1,
+    "_cell_idx": 1,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249868": {
+    "task_id": "1222249868",
+    "chapter_id": "1222249868",
+    "title": "任务1.2 探索信息的数字化表达",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T10:03:25.104520+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T10:03:25.104520+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "e5a760c01c1ae98b9ec31b351bf55e66"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:03:25.104526+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801297+00:00",
+    "updated_at_utc": "2026-12-14T10:03:25.104520+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:03:25.104520+00:00",
+    "last_started_at": "2026-12-14T10:03:25.104520+00:00",
+    "last_finished_at": "2026-12-14T10:03:25.104520+00:00",
+    "last_success_at_utc": "2026-12-14T10:03:25.104520+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 2,
+    "_cell_idx": 2,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249868:video2": {
+    "task_id": "1222249868:video2",
+    "chapter_id": "1222249868",
+    "title": "任务1.2 探索信息的数字化表达",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T10:11:20.419403+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T10:11:20.419403+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "aeedce966602f47c61e340e10134f6a4"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:11:20.419410+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801303+00:00",
+    "updated_at_utc": "2026-12-14T10:11:20.419403+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:11:20.419403+00:00",
+    "last_started_at": "2026-12-14T10:11:20.419403+00:00",
+    "last_finished_at": "2026-12-14T10:11:20.419403+00:00",
+    "last_success_at_utc": "2026-12-14T10:11:20.419403+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 2,
+    "_cell_idx": 2,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249868:video3": {
+    "task_id": "1222249868:video3",
+    "chapter_id": "1222249868",
+    "title": "任务1.2 探索信息的数字化表达",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T10:16:08.028206+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T10:16:08.028206+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "740ed0e17d473651118c7b0d0ee1e9f2"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:16:08.028212+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801330+00:00",
+    "updated_at_utc": "2026-12-14T10:16:08.028206+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:16:08.028206+00:00",
+    "last_started_at": "2026-12-14T10:16:08.028206+00:00",
+    "last_finished_at": "2026-12-14T10:16:08.028206+00:00",
+    "last_success_at_utc": "2026-12-14T10:16:08.028206+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 2,
+    "_cell_idx": 2,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249868:video4": {
+    "task_id": "1222249868:video4",
+    "chapter_id": "1222249868",
+    "title": "任务1.2 探索信息的数字化表达",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T10:20:47.173354+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T10:20:47.173354+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "26a5ab868750310518c9cb3c4c6a268c"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:20:47.173360+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801336+00:00",
+    "updated_at_utc": "2026-12-14T10:20:47.173354+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:20:47.173354+00:00",
+    "last_started_at": "2026-12-14T10:20:47.173354+00:00",
+    "last_finished_at": "2026-12-14T10:20:47.173354+00:00",
+    "last_success_at_utc": "2026-12-14T10:20:47.173354+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 2,
+    "_cell_idx": 2,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249868:other": {
+    "task_id": "1222249868:other",
+    "chapter_id": "1222249868",
+    "title": "任务1.2 探索信息的数字化表达",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801339+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801341+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801342+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801342+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 2,
+    "_cell_idx": 2,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249871": {
+    "task_id": "1222249871",
+    "chapter_id": "1222249871",
+    "title": "任务1.3 洞见信息的计算机硬件",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T10:29:33.728288+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T10:29:33.728288+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "b50c3980862e7fa002d8271faee5cdba"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:29:33.728294+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801347+00:00",
+    "updated_at_utc": "2026-12-14T10:29:33.728288+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:29:33.728288+00:00",
+    "last_started_at": "2026-12-14T10:29:33.728288+00:00",
+    "last_finished_at": "2026-12-14T10:29:33.728288+00:00",
+    "last_success_at_utc": "2026-12-14T10:29:33.728288+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 3,
+    "_cell_idx": 3,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249871:video2": {
+    "task_id": "1222249871:video2",
+    "chapter_id": "1222249871",
+    "title": "任务1.3 洞见信息的计算机硬件",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T10:36:54.092453+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T10:36:54.092453+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "802e668cd0b2cbcb84620c81086fc3cf"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:36:54.092460+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801352+00:00",
+    "updated_at_utc": "2026-12-14T10:36:54.092453+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:36:54.092453+00:00",
+    "last_started_at": "2026-12-14T10:36:54.092453+00:00",
+    "last_finished_at": "2026-12-14T10:36:54.092453+00:00",
+    "last_success_at_utc": "2026-12-14T10:36:54.092453+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 3,
+    "_cell_idx": 3,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249871:video3": {
+    "task_id": "1222249871:video3",
+    "chapter_id": "1222249871",
+    "title": "任务1.3 洞见信息的计算机硬件",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T10:41:30.592241+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T10:41:30.592241+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "84d7fe2e6d523e58826adfe59c8b9714"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:41:30.592247+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801359+00:00",
+    "updated_at_utc": "2026-12-14T10:41:30.592241+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:41:30.592241+00:00",
+    "last_started_at": "2026-12-14T10:41:30.592241+00:00",
+    "last_finished_at": "2026-12-14T10:41:30.592241+00:00",
+    "last_success_at_utc": "2026-12-14T10:41:30.592241+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 3,
+    "_cell_idx": 3,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249871:other": {
+    "task_id": "1222249871:other",
+    "chapter_id": "1222249871",
+    "title": "任务1.3 洞见信息的计算机硬件",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801362+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801363+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801364+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801364+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 3,
+    "_cell_idx": 3,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249875:other": {
+    "task_id": "1222249875:other",
+    "chapter_id": "1222249875",
+    "title": "独立实践项目：了解数字信息与模拟装机训练",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801367+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801368+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801369+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801369+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 4,
+    "_cell_idx": 4,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249878:other": {
+    "task_id": "1222249878:other",
+    "chapter_id": "1222249878",
+    "title": "项目2 导入",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801372+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801374+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801375+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801375+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 5,
+    "_cell_idx": 5,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249900:other": {
+    "task_id": "1222249900:other",
+    "chapter_id": "1222249900",
+    "title": "任务2.1 走近神奇的操作系统",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801378+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801379+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801381+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801381+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 6,
+    "_cell_idx": 6,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914:other": {
+    "task_id": "1222249914:other",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801385+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801386+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801387+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801387+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249920:other": {
+    "task_id": "1222249920:other",
+    "chapter_id": "1222249920",
+    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801390+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801392+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801393+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801393+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 8,
+    "_cell_idx": 8,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249921:other": {
+    "task_id": "1222249921:other",
+    "chapter_id": "1222249921",
+    "title": "项目3 导入",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801396+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801397+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801398+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801398+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 9,
+    "_cell_idx": 9,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249923:other": {
+    "task_id": "1222249923:other",
+    "chapter_id": "1222249923",
+    "title": "任务3.1 掌握 WPS文档编辑排版技法",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801401+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801403+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801404+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801404+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 10,
+    "_cell_idx": 10,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249925:other": {
+    "task_id": "1222249925:other",
+    "chapter_id": "1222249925",
+    "title": "任务3.2 精通 WPS 文字图文混排",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801407+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801408+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801409+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801409+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 11,
+    "_cell_idx": 11,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249927:other": {
+    "task_id": "1222249927:other",
+    "chapter_id": "1222249927",
+    "title": "任务3.3 美化设计WPS文字表格",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801412+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801414+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801415+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801415+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 12,
+    "_cell_idx": 12,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249929:other": {
+    "task_id": "1222249929:other",
+    "chapter_id": "1222249929",
+    "title": "独立实践项目：长文档排版",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801418+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801420+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801421+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801421+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 13,
+    "_cell_idx": 13,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249930:other": {
+    "task_id": "1222249930:other",
+    "chapter_id": "1222249930",
+    "title": "项目4 导入",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801424+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801425+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801426+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801426+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 14,
+    "_cell_idx": 14,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249934:other": {
+    "task_id": "1222249934:other",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801429+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801431+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801432+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801432+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935:other": {
+    "task_id": "1222249935:other",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801435+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801436+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801437+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801437+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249937:other": {
+    "task_id": "1222249937:other",
+    "chapter_id": "1222249937",
+    "title": "任务4.3 应用图表开展表格数据分析",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801441+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801442+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801444+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801444+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 17,
+    "_cell_idx": 17,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249938:other": {
+    "task_id": "1222249938:other",
+    "chapter_id": "1222249938",
+    "title": "独立实践项目：动态图表数据分析",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801561+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801563+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801565+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801565+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 18,
+    "_cell_idx": 18,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249940:other": {
+    "task_id": "1222249940:other",
+    "chapter_id": "1222249940",
+    "title": "项目5 导入",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801568+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801570+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801571+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801571+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 19,
+    "_cell_idx": 19,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249941:other": {
+    "task_id": "1222249941:other",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801574+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801575+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801577+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801577+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249943:other": {
+    "task_id": "1222249943:other",
+    "chapter_id": "1222249943",
+    "title": "任务5.2 编辑制作并应用幻灯片母版",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801580+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801581+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801582+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801582+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 21,
+    "_cell_idx": 21,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:other": {
+    "task_id": "1222249944:other",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801586+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801587+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801588+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801588+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249947:other": {
+    "task_id": "1222249947:other",
+    "chapter_id": "1222249947",
+    "title": "独立实践项目：公司汇报演示文稿",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801591+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801592+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801593+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801593+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 23,
+    "_cell_idx": 23,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249949:other": {
+    "task_id": "1222249949:other",
+    "chapter_id": "1222249949",
+    "title": "项目6 导入",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801598+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801599+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801600+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801600+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 24,
+    "_cell_idx": 24,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249951:other": {
+    "task_id": "1222249951:other",
+    "chapter_id": "1222249951",
+    "title": "任务6.1 驾驭日常信息搜索技巧",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801603+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801604+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801606+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801606+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 25,
+    "_cell_idx": 25,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249952:other": {
+    "task_id": "1222249952:other",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801608+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801610+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801611+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801611+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249956:other": {
+    "task_id": "1222249956:other",
+    "chapter_id": "1222249956",
+    "title": "任务6.3 筑牢信息安全防护屏障",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801614+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801615+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801616+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801616+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 27,
+    "_cell_idx": 27,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249958:other": {
+    "task_id": "1222249958:other",
+    "chapter_id": "1222249958",
+    "title": "任务6.4 遵守信息法律法规与伦理规范",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801619+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801621+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801622+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801622+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 28,
+    "_cell_idx": 28,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249960:other": {
+    "task_id": "1222249960:other",
+    "chapter_id": "1222249960",
+    "title": "独立实践项目：信息赋能生活",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801625+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801626+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801627+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801627+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 29,
+    "_cell_idx": 29,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249961:other": {
+    "task_id": "1222249961:other",
+    "chapter_id": "1222249961",
+    "title": "项目7 导入",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801630+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801632+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801633+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801633+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 30,
+    "_cell_idx": 30,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249964:other": {
+    "task_id": "1222249964:other",
+    "chapter_id": "1222249964",
+    "title": "任务7.1 概览新一代信息技术",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801636+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801637+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801638+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801638+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 31,
+    "_cell_idx": 31,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249968:other": {
+    "task_id": "1222249968:other",
+    "chapter_id": "1222249968",
+    "title": "任务7.2 走进大数据技术",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801641+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801642+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801644+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801644+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 32,
+    "_cell_idx": 32,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249971:other": {
+    "task_id": "1222249971:other",
+    "chapter_id": "1222249971",
+    "title": "任务7.3 探秘人工智能技术",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801646+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801648+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801649+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801649+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 33,
+    "_cell_idx": 33,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249974:other": {
+    "task_id": "1222249974:other",
+    "chapter_id": "1222249974",
+    "title": "独立实践项目：逻辑回归模型---泰坦尼克乘客生存分析",
+    "task_type": "other",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:41:49.801652+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T09:41:49.801654+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:41:49.801655+00:00",
+    "updated_at_utc": "2026-12-14T09:41:49.801655+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 34,
+    "_cell_idx": 34,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249900": {
+    "task_id": "1222249900",
+    "chapter_id": "1222249900",
+    "title": "任务2.1 走近神奇的操作系统",
+    "task_type": "video",
+    "status": "PENDING",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "CONFLICT",
+      "verified_at_utc": "2026-12-14T10:58:19.429901+00:00",
+      "run_id": "",
+      "source_detail": "live re-check confirmed pending"
+    },
+    "completion_evidence": {
+      "type": "CONFLICT",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T10:58:19.429895+00:00",
+      "detail": "live verification: now pending",
+      "passed_object_ids": [
+        "5702348d063ce1ac89fbc0dc1019e170"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:49:22.960999+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:58:04.282621+00:00",
+    "updated_at_utc": "2026-12-14T10:58:19.429901+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:49:22.960993+00:00",
+    "last_started_at": "2026-12-14T10:49:22.960993+00:00",
+    "last_finished_at": "2026-12-14T10:49:22.960993+00:00",
+    "last_success_at_utc": "2026-12-14T10:49:22.960993+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 6,
+    "_cell_idx": 6,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T10:58:19.429890+00:00"
+  },
+  "1222249900:video2": {
+    "task_id": "1222249900:video2",
+    "chapter_id": "1222249900",
+    "title": "任务2.1 走近神奇的操作系统",
+    "task_type": "video",
+    "status": "FAILED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 1,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T09:58:04.282626+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "ISPASSED_FALSE",
+      "run_id": "49256308924",
+      "detail": "INCONCLUSIVE — passed=8/10(obs), isPassed_seen=False, max_ct=553s",
+      "consecutive_failures": 1,
+      "occurred_at_utc": "2026-12-14T10:56:38.318783+00:00"
+    },
+    "created_at_utc": "2026-12-14T09:58:04.282628+00:00",
+    "updated_at_utc": "2026-12-14T10:56:38.318783+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T10:56:38.318783+00:00",
+    "last_started_at": "2026-12-14T10:56:38.318783+00:00",
+    "last_finished_at": "2026-12-14T10:56:38.318783+00:00",
+    "last_success_at_utc": null,
+    "last_failure_at_utc": "2026-12-14T10:56:38.318783+00:00",
+    "_ch_idx": 6,
+    "_cell_idx": 6,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914": {
+    "task_id": "1222249914",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T11:02:32.506841+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T11:02:32.506841+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "7e48faceaf07674ba51ca86074682fa6"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T11:02:32.506848+00:00"
+    },
+    "created_at_utc": "2026-12-14T10:23:15.447858+00:00",
+    "updated_at_utc": "2026-12-14T11:02:32.506841+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T11:02:32.506841+00:00",
+    "last_started_at": "2026-12-14T11:02:32.506841+00:00",
+    "last_finished_at": "2026-12-14T11:02:32.506841+00:00",
+    "last_success_at_utc": "2026-12-14T11:02:32.506841+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914:video2": {
+    "task_id": "1222249914:video2",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T11:09:51.765148+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T11:09:51.765148+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "86966fe987981401f6a6c579806f09f7"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T11:09:51.765155+00:00"
+    },
+    "created_at_utc": "2026-12-14T10:23:15.447864+00:00",
+    "updated_at_utc": "2026-12-14T11:09:51.765148+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T11:09:51.765148+00:00",
+    "last_started_at": "2026-12-14T11:09:51.765148+00:00",
+    "last_finished_at": "2026-12-14T11:09:51.765148+00:00",
+    "last_success_at_utc": "2026-12-14T11:09:51.765148+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914:video3": {
+    "task_id": "1222249914:video3",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T11:18:45.789606+00:00",
+      "run_id": "49256308924",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49256308924",
+      "observed_at_utc": "2026-12-14T11:18:45.789606+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "2419486d85f2a81eb64bcc1fe944dc03"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T11:18:45.789613+00:00"
+    },
+    "created_at_utc": "2026-12-14T10:23:15.447871+00:00",
+    "updated_at_utc": "2026-12-14T11:18:45.789606+00:00",
+    "last_run_id": "49256308924",
+    "last_run_at_utc": "2026-12-14T11:18:45.789606+00:00",
+    "last_started_at": "2026-12-14T11:18:45.789606+00:00",
+    "last_finished_at": "2026-12-14T11:18:45.789606+00:00",
+    "last_success_at_utc": "2026-12-14T11:18:45.789606+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249914:video4": {
+    "task_id": "1222249914:video4",
+    "chapter_id": "1222249914",
+    "title": "任务2.2探秘计算机网络空间",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T10:23:15.447874+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:23:15.447875+00:00"
+    },
+    "created_at_utc": "2026-12-14T10:23:15.447877+00:00",
+    "updated_at_utc": "2026-12-14T10:23:15.447877+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 7,
+    "_cell_idx": 7,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249920": {
+    "task_id": "1222249920",
+    "chapter_id": "1222249920",
+    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T10:43:49.547567+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:43:49.547569+00:00"
+    },
+    "created_at_utc": "2026-12-14T10:43:49.547570+00:00",
+    "updated_at_utc": "2026-12-14T10:43:49.547570+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 8,
+    "_cell_idx": 8,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249920:video2": {
+    "task_id": "1222249920:video2",
+    "chapter_id": "1222249920",
+    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T10:43:49.547574+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:43:49.547575+00:00"
+    },
+    "created_at_utc": "2026-12-14T10:43:49.547577+00:00",
+    "updated_at_utc": "2026-12-14T10:43:49.547577+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 8,
+    "_cell_idx": 8,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249920:video3": {
+    "task_id": "1222249920:video3",
+    "chapter_id": "1222249920",
+    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T10:43:49.547580+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T10:43:49.547581+00:00"
+    },
+    "created_at_utc": "2026-12-14T10:43:49.547582+00:00",
+    "updated_at_utc": "2026-12-14T10:43:49.547582+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 8,
+    "_cell_idx": 8,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  }
+}

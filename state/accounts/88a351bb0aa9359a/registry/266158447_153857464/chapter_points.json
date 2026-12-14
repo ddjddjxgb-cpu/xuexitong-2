@@ -1,0 +1,56 @@
+{
+  "1222249861": {
+    "video_total": 0,
+    "video_finished": 0,
+    "has_video": false,
+    "updated_at": "2026-12-14T09:41:49.806823+00:00"
+  },
+  "1222249865": {
+    "video_total": 2,
+    "video_finished": 2,
+    "has_video": true,
+    "updated_at": "2026-12-14T09:58:04.280600+00:00"
+  },
+  "1222249868": {
+    "video_total": 4,
+    "video_finished": 4,
+    "has_video": true,
+    "updated_at": "2026-12-14T10:23:15.445982+00:00"
+  },
+  "1222249871": {
+    "video_total": 3,
+    "video_finished": 3,
+    "has_video": true,
+    "updated_at": "2026-12-14T10:43:49.545154+00:00"
+  },
+  "1222249875": {
+    "video_total": 0,
+    "video_finished": 0,
+    "has_video": false,
+    "updated_at": "2026-12-14T09:58:04.279342+00:00"
+  },
+  "1222249878": {
+    "video_total": 0,
+    "video_finished": 0,
+    "has_video": false,
+    "updated_at": "2026-12-14T09:58:04.279640+00:00"
+  },
+  "1222249900": {
+    "video_total": 2,
+    "video_finished": 0,
+    "has_video": true,
+    "updated_at": "2026-12-14T11:20:27.308747+00:00"
+  },
+  "1222249914": {
+    "video_total": 4,
+    "video_finished": 3,
+    "has_video": true,
+    "updated_at": "2026-12-14T11:20:27.304072+00:00"
+  },
+  "1222249920": {
+    "video_total": 3,
+    "video_finished": 0,
+    "has_video": true,
+    "updated_at": "2026-12-14T11:20:27.304399+00:00"
+  }
+}
