@@ -2222,10 +2222,10 @@
     "chapter_id": "1222249900",
     "title": "任务2.1 走近神奇的操作系统",
     "task_type": "video",
-    "status": "PENDING",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 1,
-    "attempts": 1,
+    "attempt_count": 2,
+    "attempts": 2,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -2234,51 +2234,49 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "CONFLICT",
-      "verified_at_utc": "2026-12-14T10:58:19.429901+00:00",
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:19:29.608684+00:00",
       "run_id": "",
-      "source_detail": "live re-check confirmed pending"
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "CONFLICT",
-      "source": "isPassed",
-      "run_id": "49256308924",
-      "observed_at_utc": "2026-12-14T10:58:19.429895+00:00",
-      "detail": "live verification: now pending",
-      "passed_object_ids": [
-        "5702348d063ce1ac89fbc0dc1019e170"
-      ]
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T12:19:29.608689+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
     },
     "failure": {
       "stage": "",
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T10:49:22.960999+00:00"
+      "occurred_at_utc": "2026-12-14T12:09:35.137675+00:00"
     },
     "created_at_utc": "2026-12-14T09:58:04.282621+00:00",
-    "updated_at_utc": "2026-12-14T10:58:19.429901+00:00",
-    "last_run_id": "49256308924",
-    "last_run_at_utc": "2026-12-14T10:49:22.960993+00:00",
-    "last_started_at": "2026-12-14T10:49:22.960993+00:00",
-    "last_finished_at": "2026-12-14T10:49:22.960993+00:00",
-    "last_success_at_utc": "2026-12-14T10:49:22.960993+00:00",
+    "updated_at_utc": "2026-12-14T12:11:17.008192+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T12:09:35.137668+00:00",
+    "last_started_at": "2026-12-14T12:09:35.137668+00:00",
+    "last_finished_at": "2026-12-14T12:09:35.137668+00:00",
+    "last_success_at_utc": "2026-12-14T12:09:35.137668+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 6,
     "_cell_idx": 6,
-    "rollback_count": 1,
-    "last_rollback_at_utc": "2026-12-14T10:58:19.429890+00:00"
+    "rollback_count": 2,
+    "last_rollback_at_utc": "2026-12-14T12:11:17.008180+00:00"
   },
   "1222249900:video2": {
     "task_id": "1222249900:video2",
     "chapter_id": "1222249900",
     "title": "任务2.1 走近神奇的操作系统",
     "task_type": "video",
-    "status": "FAILED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 1,
-    "attempts": 1,
-    "consecutive_failures": 1,
+    "attempt_count": 2,
+    "attempts": 2,
+    "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
       "run_id": null,
@@ -2286,33 +2284,35 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:16:46.890818+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
-      "run_id": "",
-      "observed_at_utc": "2026-12-14T09:58:04.282626+00:00",
-      "detail": "",
-      "passed_object_ids": []
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T12:16:46.890818+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "68e66ef790f4e570ef018e9ac3e6164f"
+      ]
     },
     "failure": {
-      "stage": "ISPASSED_FALSE",
-      "run_id": "49256308924",
-      "detail": "INCONCLUSIVE — passed=8/10(obs), isPassed_seen=False, max_ct=553s",
-      "consecutive_failures": 1,
-      "occurred_at_utc": "2026-12-14T10:56:38.318783+00:00"
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:16:46.890825+00:00"
     },
     "created_at_utc": "2026-12-14T09:58:04.282628+00:00",
-    "updated_at_utc": "2026-12-14T10:56:38.318783+00:00",
-    "last_run_id": "49256308924",
-    "last_run_at_utc": "2026-12-14T10:56:38.318783+00:00",
-    "last_started_at": "2026-12-14T10:56:38.318783+00:00",
-    "last_finished_at": "2026-12-14T10:56:38.318783+00:00",
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-14T12:16:46.890818+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T12:16:46.890818+00:00",
+    "last_started_at": "2026-12-14T12:16:46.890818+00:00",
+    "last_finished_at": "2026-12-14T12:16:46.890818+00:00",
+    "last_success_at_utc": "2026-12-14T12:16:46.890818+00:00",
     "last_failure_at_utc": "2026-12-14T10:56:38.318783+00:00",
     "_ch_idx": 6,
     "_cell_idx": 6,
@@ -2480,11 +2480,11 @@
     "chapter_id": "1222249914",
     "title": "任务2.2探秘计算机网络空间",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
-    "consecutive_failures": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 1,
     "max_attempts": 3,
     "lease": {
       "run_id": null,
@@ -2492,34 +2492,34 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:23:54.929559+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
       "run_id": "",
-      "observed_at_utc": "2026-12-14T10:23:15.447874+00:00",
-      "detail": "",
+      "observed_at_utc": "2026-12-14T12:23:54.929564+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
       "passed_object_ids": []
     },
     "failure": {
-      "stage": "",
-      "run_id": "",
-      "detail": "",
-      "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T10:23:15.447875+00:00"
+      "stage": "ISPASSED_FALSE",
+      "run_id": "49281430572",
+      "detail": "INCONCLUSIVE — passed=8/10(obs), isPassed_seen=False, max_ct=215s",
+      "consecutive_failures": 1,
+      "occurred_at_utc": "2026-12-14T12:22:12.663544+00:00"
     },
     "created_at_utc": "2026-12-14T10:23:15.447877+00:00",
-    "updated_at_utc": "2026-12-14T10:23:15.447877+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
+    "updated_at_utc": "2026-12-14T12:22:12.663544+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T12:22:12.663544+00:00",
+    "last_started_at": "2026-12-14T12:22:12.663544+00:00",
+    "last_finished_at": "2026-12-14T12:22:12.663544+00:00",
     "last_success_at_utc": null,
-    "last_failure_at_utc": null,
+    "last_failure_at_utc": "2026-12-14T12:22:12.663544+00:00",
     "_ch_idx": 7,
     "_cell_idx": 7,
     "rollback_count": 0,
@@ -2530,10 +2530,10 @@
     "chapter_id": "1222249920",
     "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -2542,17 +2542,17 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:48:28.756628+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
       "run_id": "",
-      "observed_at_utc": "2026-12-14T10:43:49.547567+00:00",
-      "detail": "",
+      "observed_at_utc": "2026-12-14T12:48:28.756632+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
       "passed_object_ids": []
     },
     "failure": {
@@ -2560,30 +2560,30 @@
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T10:43:49.547569+00:00"
+      "occurred_at_utc": "2026-12-14T12:27:22.977933+00:00"
     },
     "created_at_utc": "2026-12-14T10:43:49.547570+00:00",
-    "updated_at_utc": "2026-12-14T10:43:49.547570+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-14T12:29:04.309836+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T12:27:22.977927+00:00",
+    "last_started_at": "2026-12-14T12:27:22.977927+00:00",
+    "last_finished_at": "2026-12-14T12:27:22.977927+00:00",
+    "last_success_at_utc": "2026-12-14T12:27:22.977927+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 8,
     "_cell_idx": 8,
-    "rollback_count": 0,
-    "last_rollback_at_utc": ""
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T12:29:04.309825+00:00"
   },
   "1222249920:video2": {
     "task_id": "1222249920:video2",
     "chapter_id": "1222249920",
     "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
     "task_type": "video",
-    "status": "DISCOVERED",
+    "status": "COMPLETED",
     "priority": 0,
-    "attempt_count": 0,
-    "attempts": 0,
+    "attempt_count": 1,
+    "attempts": 1,
     "consecutive_failures": 0,
     "max_attempts": 3,
     "lease": {
@@ -2592,17 +2592,17 @@
       "expires_at_utc": null
     },
     "verification": {
-      "level": "NONE",
-      "verified_at_utc": null,
-      "run_id": null,
-      "source_detail": ""
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:48:28.756636+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
     },
     "completion_evidence": {
-      "type": "NONE",
-      "source": "",
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
       "run_id": "",
-      "observed_at_utc": "2026-12-14T10:43:49.547574+00:00",
-      "detail": "",
+      "observed_at_utc": "2026-12-14T12:48:28.756638+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
       "passed_object_ids": []
     },
     "failure": {
@@ -2610,25 +2610,1727 @@
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T10:43:49.547575+00:00"
+      "occurred_at_utc": "2026-12-14T12:31:05.366052+00:00"
     },
     "created_at_utc": "2026-12-14T10:43:49.547577+00:00",
-    "updated_at_utc": "2026-12-14T10:43:49.547577+00:00",
-    "last_run_id": null,
-    "last_run_at_utc": null,
-    "last_started_at": null,
-    "last_finished_at": null,
-    "last_success_at_utc": null,
+    "updated_at_utc": "2026-12-14T12:33:18.956734+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T12:31:05.366045+00:00",
+    "last_started_at": "2026-12-14T12:31:05.366045+00:00",
+    "last_finished_at": "2026-12-14T12:31:05.366045+00:00",
+    "last_success_at_utc": "2026-12-14T12:31:05.366045+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 8,
+    "_cell_idx": 8,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T12:33:18.956724+00:00"
+  },
+  "1222249920:video3": {
+    "task_id": "1222249920:video3",
+    "chapter_id": "1222249920",
+    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T12:46:09.397115+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T12:46:09.397115+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "e3fba9ecae79ec1ee3e9e756e9b50b1f"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:46:09.397123+00:00"
+    },
+    "created_at_utc": "2026-12-14T10:43:49.547582+00:00",
+    "updated_at_utc": "2026-12-14T12:46:09.397115+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T12:46:09.397115+00:00",
+    "last_started_at": "2026-12-14T12:46:09.397115+00:00",
+    "last_finished_at": "2026-12-14T12:46:09.397115+00:00",
+    "last_success_at_utc": "2026-12-14T12:46:09.397115+00:00",
     "last_failure_at_utc": null,
     "_ch_idx": 8,
     "_cell_idx": 8,
     "rollback_count": 0,
     "last_rollback_at_utc": ""
   },
-  "1222249920:video3": {
-    "task_id": "1222249920:video3",
-    "chapter_id": "1222249920",
-    "title": "独立实践项目：在虚拟机中安装  Windows操作系统",
+  "1222249923": {
+    "task_id": "1222249923",
+    "chapter_id": "1222249923",
+    "title": "任务3.1 掌握 WPS文档编辑排版技法",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:40:51.081443+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T15:40:51.081447+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T12:53:53.214472+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:19:29.608707+00:00",
+    "updated_at_utc": "2026-12-14T13:02:54.147561+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T12:53:53.214466+00:00",
+    "last_started_at": "2026-12-14T12:53:53.214466+00:00",
+    "last_finished_at": "2026-12-14T12:53:53.214466+00:00",
+    "last_success_at_utc": "2026-12-14T12:53:53.214466+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 10,
+    "_cell_idx": 10,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T13:02:54.147552+00:00"
+  },
+  "1222249923:video2": {
+    "task_id": "1222249923:video2",
+    "chapter_id": "1222249923",
+    "title": "任务3.1 掌握 WPS文档编辑排版技法",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:40:51.081451+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T15:40:51.081454+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:01:00.982071+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:19:29.608716+00:00",
+    "updated_at_utc": "2026-12-14T13:02:54.147572+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T13:01:00.982063+00:00",
+    "last_started_at": "2026-12-14T13:01:00.982063+00:00",
+    "last_finished_at": "2026-12-14T13:01:00.982063+00:00",
+    "last_success_at_utc": "2026-12-14T13:01:00.982063+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 10,
+    "_cell_idx": 10,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T13:02:54.147567+00:00"
+  },
+  "1222249923:video3": {
+    "task_id": "1222249923:video3",
+    "chapter_id": "1222249923",
+    "title": "任务3.1 掌握 WPS文档编辑排版技法",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:53:56.234818+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T15:53:56.234822+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:11:30.939336+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:19:29.608722+00:00",
+    "updated_at_utc": "2026-12-14T13:13:28.727540+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T13:11:30.939329+00:00",
+    "last_started_at": "2026-12-14T13:11:30.939329+00:00",
+    "last_finished_at": "2026-12-14T13:11:30.939329+00:00",
+    "last_success_at_utc": "2026-12-14T13:11:30.939329+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 10,
+    "_cell_idx": 10,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T13:13:28.727530+00:00"
+  },
+  "1222249925": {
+    "task_id": "1222249925",
+    "chapter_id": "1222249925",
+    "title": "任务3.2 精通 WPS 文字图文混排",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:22:00.241824+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T13:22:00.241824+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "4775bfbc3013d39b815c8aaca97e7a39"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:22:00.241831+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:33:18.953464+00:00",
+    "updated_at_utc": "2026-12-14T13:22:00.241824+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T13:22:00.241824+00:00",
+    "last_started_at": "2026-12-14T13:22:00.241824+00:00",
+    "last_finished_at": "2026-12-14T13:22:00.241824+00:00",
+    "last_success_at_utc": "2026-12-14T13:22:00.241824+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 11,
+    "_cell_idx": 11,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249925:video2": {
+    "task_id": "1222249925:video2",
+    "chapter_id": "1222249925",
+    "title": "任务3.2 精通 WPS 文字图文混排",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:29:56.235203+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T13:29:56.235203+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "d3484828ce6eb693df09db49a1c0e7ce"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:29:56.235209+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:33:18.953472+00:00",
+    "updated_at_utc": "2026-12-14T13:29:56.235203+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T13:29:56.235203+00:00",
+    "last_started_at": "2026-12-14T13:29:56.235203+00:00",
+    "last_finished_at": "2026-12-14T13:29:56.235203+00:00",
+    "last_success_at_utc": "2026-12-14T13:29:56.235203+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 11,
+    "_cell_idx": 11,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249927": {
+    "task_id": "1222249927",
+    "chapter_id": "1222249927",
+    "title": "任务3.3 美化设计WPS文字表格",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:38:15.625491+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T13:38:15.625491+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "4224ab32cf16318bd1b3a62b25d0f508"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:38:15.625498+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:48:28.756652+00:00",
+    "updated_at_utc": "2026-12-14T13:38:15.625491+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T13:38:15.625491+00:00",
+    "last_started_at": "2026-12-14T13:38:15.625491+00:00",
+    "last_finished_at": "2026-12-14T13:38:15.625491+00:00",
+    "last_success_at_utc": "2026-12-14T13:38:15.625491+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 12,
+    "_cell_idx": 12,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249927:video2": {
+    "task_id": "1222249927:video2",
+    "chapter_id": "1222249927",
+    "title": "任务3.3 美化设计WPS文字表格",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 1,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:46:54.561741+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T13:46:54.561745+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "ISPASSED_FALSE",
+      "run_id": "49281430572",
+      "detail": "INCONCLUSIVE — passed=8/10(obs), isPassed_seen=False, max_ct=314s",
+      "consecutive_failures": 1,
+      "occurred_at_utc": "2026-12-14T13:44:31.702756+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:48:28.756658+00:00",
+    "updated_at_utc": "2026-12-14T13:44:31.702756+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T13:44:31.702756+00:00",
+    "last_started_at": "2026-12-14T13:44:31.702756+00:00",
+    "last_finished_at": "2026-12-14T13:44:31.702756+00:00",
+    "last_success_at_utc": null,
+    "last_failure_at_utc": "2026-12-14T13:44:31.702756+00:00",
+    "_ch_idx": 12,
+    "_cell_idx": 12,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249927:video3": {
+    "task_id": "1222249927:video3",
+    "chapter_id": "1222249927",
+    "title": "任务3.3 美化设计WPS文字表格",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:48:56.340652+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T13:48:56.340652+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "825e95fdd5d947b4c27f28090f0f8f63"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:48:56.340659+00:00"
+    },
+    "created_at_utc": "2026-12-14T12:48:28.756665+00:00",
+    "updated_at_utc": "2026-12-14T13:48:56.340652+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T13:48:56.340652+00:00",
+    "last_started_at": "2026-12-14T13:48:56.340652+00:00",
+    "last_finished_at": "2026-12-14T13:48:56.340652+00:00",
+    "last_success_at_utc": "2026-12-14T13:48:56.340652+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 12,
+    "_cell_idx": 12,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249929": {
+    "task_id": "1222249929",
+    "chapter_id": "1222249929",
+    "title": "独立实践项目：长文档排版",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T13:56:32.219657+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T13:56:32.219657+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "44132b4a06bb0d5eb65edf41fec248bc"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T13:56:32.219664+00:00"
+    },
+    "created_at_utc": "2026-12-14T13:46:54.561757+00:00",
+    "updated_at_utc": "2026-12-14T13:56:32.219657+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T13:56:32.219657+00:00",
+    "last_started_at": "2026-12-14T13:56:32.219657+00:00",
+    "last_finished_at": "2026-12-14T13:56:32.219657+00:00",
+    "last_success_at_utc": "2026-12-14T13:56:32.219657+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 13,
+    "_cell_idx": 13,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249934": {
+    "task_id": "1222249934",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T14:10:01.006739+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T14:10:01.006739+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "24a40dd721f08050a440d99934350985"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T14:10:01.006746+00:00"
+    },
+    "created_at_utc": "2026-12-14T13:59:18.238172+00:00",
+    "updated_at_utc": "2026-12-14T14:10:01.006739+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T14:10:01.006739+00:00",
+    "last_started_at": "2026-12-14T14:10:01.006739+00:00",
+    "last_finished_at": "2026-12-14T14:10:01.006739+00:00",
+    "last_success_at_utc": "2026-12-14T14:10:01.006739+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249934:video2": {
+    "task_id": "1222249934:video2",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T14:21:24.298682+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T14:21:24.298682+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "f3823e5ed8a73ef6ad45f5c4c887760e"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T14:21:24.298689+00:00"
+    },
+    "created_at_utc": "2026-12-14T13:59:18.238179+00:00",
+    "updated_at_utc": "2026-12-14T14:21:24.298682+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T14:21:24.298682+00:00",
+    "last_started_at": "2026-12-14T14:21:24.298682+00:00",
+    "last_finished_at": "2026-12-14T14:21:24.298682+00:00",
+    "last_success_at_utc": "2026-12-14T14:21:24.298682+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249934:video3": {
+    "task_id": "1222249934:video3",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T14:36:48.661506+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T14:36:48.661506+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "59c4389eaa0d67e005ca2c7948935c93"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T14:36:48.661512+00:00"
+    },
+    "created_at_utc": "2026-12-14T13:59:18.238186+00:00",
+    "updated_at_utc": "2026-12-14T14:36:48.661506+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T14:36:48.661506+00:00",
+    "last_started_at": "2026-12-14T14:36:48.661506+00:00",
+    "last_finished_at": "2026-12-14T14:36:48.661506+00:00",
+    "last_success_at_utc": "2026-12-14T14:36:48.661506+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249934:video4": {
+    "task_id": "1222249934:video4",
+    "chapter_id": "1222249934",
+    "title": "任务4.1 掌握WPS表格的基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T14:46:52.911153+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T14:46:52.911153+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "f3057980f2fa4ffa5b2bb5793a100e3d"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T14:46:52.911160+00:00"
+    },
+    "created_at_utc": "2026-12-14T13:59:18.238191+00:00",
+    "updated_at_utc": "2026-12-14T14:46:52.911153+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T14:46:52.911153+00:00",
+    "last_started_at": "2026-12-14T14:46:52.911153+00:00",
+    "last_finished_at": "2026-12-14T14:46:52.911153+00:00",
+    "last_success_at_utc": "2026-12-14T14:46:52.911153+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 15,
+    "_cell_idx": 15,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935": {
+    "task_id": "1222249935",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:00:30.031237+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T15:00:30.031237+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "1abecea5061f4fb4c60e7e72755914c1"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T15:00:30.031244+00:00"
+    },
+    "created_at_utc": "2026-12-14T14:12:39.719370+00:00",
+    "updated_at_utc": "2026-12-14T15:00:30.031237+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T15:00:30.031237+00:00",
+    "last_started_at": "2026-12-14T15:00:30.031237+00:00",
+    "last_finished_at": "2026-12-14T15:00:30.031237+00:00",
+    "last_success_at_utc": "2026-12-14T15:00:30.031237+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935:video2": {
+    "task_id": "1222249935:video2",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:09:37.692934+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T15:09:37.692934+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "b892ea2d207f7d59ddad01a6635a87a2"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T15:09:37.692942+00:00"
+    },
+    "created_at_utc": "2026-12-14T14:12:39.719377+00:00",
+    "updated_at_utc": "2026-12-14T15:09:37.692934+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T15:09:37.692934+00:00",
+    "last_started_at": "2026-12-14T15:09:37.692934+00:00",
+    "last_finished_at": "2026-12-14T15:09:37.692934+00:00",
+    "last_success_at_utc": "2026-12-14T15:09:37.692934+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935:video3": {
+    "task_id": "1222249935:video3",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:20:08.160157+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T15:20:08.160157+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "49ada044acb0ebdec5104362972d2b54"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T15:20:08.160164+00:00"
+    },
+    "created_at_utc": "2026-12-14T14:12:39.719383+00:00",
+    "updated_at_utc": "2026-12-14T15:20:08.160157+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T15:20:08.160157+00:00",
+    "last_started_at": "2026-12-14T15:20:08.160157+00:00",
+    "last_finished_at": "2026-12-14T15:20:08.160157+00:00",
+    "last_success_at_utc": "2026-12-14T15:20:08.160157+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249935:video4": {
+    "task_id": "1222249935:video4",
+    "chapter_id": "1222249935",
+    "title": "任务4.2 应用公式函数整理表格数据",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:25:23.397250+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T15:25:23.397250+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "d3d466d2e7237706827dfdb009af6b6e"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T15:25:23.397256+00:00"
+    },
+    "created_at_utc": "2026-12-14T14:12:39.719388+00:00",
+    "updated_at_utc": "2026-12-14T15:25:23.397250+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T15:25:23.397250+00:00",
+    "last_started_at": "2026-12-14T15:25:23.397250+00:00",
+    "last_finished_at": "2026-12-14T15:25:23.397250+00:00",
+    "last_success_at_utc": "2026-12-14T15:25:23.397250+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 16,
+    "_cell_idx": 16,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249937": {
+    "task_id": "1222249937",
+    "chapter_id": "1222249937",
+    "title": "任务4.3 应用图表开展表格数据分析",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:31:50.305122+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T15:31:50.305122+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "972f0574b2c7f09a263f039adb78f8a4"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T15:31:50.305129+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:12:11.495779+00:00",
+    "updated_at_utc": "2026-12-14T15:31:50.305122+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T15:31:50.305122+00:00",
+    "last_started_at": "2026-12-14T15:31:50.305122+00:00",
+    "last_finished_at": "2026-12-14T15:31:50.305122+00:00",
+    "last_success_at_utc": "2026-12-14T15:31:50.305122+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 17,
+    "_cell_idx": 17,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249937:video2": {
+    "task_id": "1222249937:video2",
+    "chapter_id": "1222249937",
+    "title": "任务4.3 应用图表开展表格数据分析",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:38:07.687606+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T15:38:07.687606+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "9342d67b564914eb34185c3696de5e57"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T15:38:07.687613+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:12:11.495786+00:00",
+    "updated_at_utc": "2026-12-14T15:38:07.687606+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T15:38:07.687606+00:00",
+    "last_started_at": "2026-12-14T15:38:07.687606+00:00",
+    "last_finished_at": "2026-12-14T15:38:07.687606+00:00",
+    "last_success_at_utc": "2026-12-14T15:38:07.687606+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 17,
+    "_cell_idx": 17,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249938": {
+    "task_id": "1222249938",
+    "chapter_id": "1222249938",
+    "title": "独立实践项目：动态图表数据分析",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:43:54.372611+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T15:43:54.372611+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "80f5d90b3d568519b697c093dc29f22c"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T15:43:54.372618+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:34:07.234070+00:00",
+    "updated_at_utc": "2026-12-14T15:43:54.372611+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T15:43:54.372611+00:00",
+    "last_started_at": "2026-12-14T15:43:54.372611+00:00",
+    "last_finished_at": "2026-12-14T15:43:54.372611+00:00",
+    "last_success_at_utc": "2026-12-14T15:43:54.372611+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 18,
+    "_cell_idx": 18,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249941": {
+    "task_id": "1222249941",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T15:51:13.870717+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T15:51:13.870717+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "081919a4e82d5c563e4ada292ad900f1"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T15:51:13.870724+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:40:51.081476+00:00",
+    "updated_at_utc": "2026-12-14T15:51:13.870717+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T15:51:13.870717+00:00",
+    "last_started_at": "2026-12-14T15:51:13.870717+00:00",
+    "last_finished_at": "2026-12-14T15:51:13.870717+00:00",
+    "last_success_at_utc": "2026-12-14T15:51:13.870717+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249941:video2": {
+    "task_id": "1222249941:video2",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:22:58.994111+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T16:22:58.994115+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:00:11.174530+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:40:51.081483+00:00",
+    "updated_at_utc": "2026-12-14T16:11:58.216172+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:00:11.174523+00:00",
+    "last_started_at": "2026-12-14T16:00:11.174523+00:00",
+    "last_finished_at": "2026-12-14T16:00:11.174523+00:00",
+    "last_success_at_utc": "2026-12-14T16:00:11.174523+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T16:11:58.216162+00:00"
+  },
+  "1222249941:video3": {
+    "task_id": "1222249941:video3",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:22:58.994118+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T16:22:58.994121+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:10:00.865530+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:40:51.081489+00:00",
+    "updated_at_utc": "2026-12-14T16:11:58.216181+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:10:00.865523+00:00",
+    "last_started_at": "2026-12-14T16:10:00.865523+00:00",
+    "last_finished_at": "2026-12-14T16:10:00.865523+00:00",
+    "last_success_at_utc": "2026-12-14T16:10:00.865523+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 1,
+    "last_rollback_at_utc": "2026-12-14T16:11:58.216177+00:00"
+  },
+  "1222249941:video4": {
+    "task_id": "1222249941:video4",
+    "chapter_id": "1222249941",
+    "title": "任务5.1 掌握WPS演示文稿基本操作",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 1,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:15:01.035908+00:00",
+      "run_id": "",
+      "source_detail": "live job points: server marked this point finished"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "live job points",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T16:15:01.035913+00:00",
+      "detail": "server finished marker on the exact point (manual watch / server truth)",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "ISPASSED_FALSE",
+      "run_id": "49281430572",
+      "detail": "INCONCLUSIVE — passed=8/10(obs), isPassed_seen=False, max_ct=32s",
+      "consecutive_failures": 1,
+      "occurred_at_utc": "2026-12-14T16:13:02.999446+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:40:51.081495+00:00",
+    "updated_at_utc": "2026-12-14T16:13:02.999446+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:13:02.999446+00:00",
+    "last_started_at": "2026-12-14T16:13:02.999446+00:00",
+    "last_finished_at": "2026-12-14T16:13:02.999446+00:00",
+    "last_success_at_utc": null,
+    "last_failure_at_utc": "2026-12-14T16:13:02.999446+00:00",
+    "_ch_idx": 20,
+    "_cell_idx": 20,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249943": {
+    "task_id": "1222249943",
+    "chapter_id": "1222249943",
+    "title": "任务5.2 编辑制作并应用幻灯片母版",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:20:35.214571+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T16:20:35.214571+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "6094743e943ddf35e4fa17725887e116"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:20:35.214578+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:46:12.354246+00:00",
+    "updated_at_utc": "2026-12-14T16:20:35.214571+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:20:35.214571+00:00",
+    "last_started_at": "2026-12-14T16:20:35.214571+00:00",
+    "last_finished_at": "2026-12-14T16:20:35.214571+00:00",
+    "last_success_at_utc": "2026-12-14T16:20:35.214571+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 21,
+    "_cell_idx": 21,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249943:video2": {
+    "task_id": "1222249943:video2",
+    "chapter_id": "1222249943",
+    "title": "任务5.2 编辑制作并应用幻灯片母版",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:30:22.012701+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T16:30:22.012701+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "3f683fc76939d8c861871a1473316bd5"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:30:22.012708+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:46:12.354253+00:00",
+    "updated_at_utc": "2026-12-14T16:30:22.012701+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:30:22.012701+00:00",
+    "last_started_at": "2026-12-14T16:30:22.012701+00:00",
+    "last_finished_at": "2026-12-14T16:30:22.012701+00:00",
+    "last_success_at_utc": "2026-12-14T16:30:22.012701+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 21,
+    "_cell_idx": 21,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944": {
+    "task_id": "1222249944",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:37:37.482059+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T16:37:37.482059+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "fc06b58630f8c703c12de775ca6ce952"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:37:37.482066+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:53:56.234848+00:00",
+    "updated_at_utc": "2026-12-14T16:37:37.482059+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:37:37.482059+00:00",
+    "last_started_at": "2026-12-14T16:37:37.482059+00:00",
+    "last_finished_at": "2026-12-14T16:37:37.482059+00:00",
+    "last_success_at_utc": "2026-12-14T16:37:37.482059+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:video2": {
+    "task_id": "1222249944:video2",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:42:38.064541+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T16:42:38.064541+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "72ed139f28140cddd55c15e12e5e6deb"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:42:38.064548+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:53:56.234855+00:00",
+    "updated_at_utc": "2026-12-14T16:42:38.064541+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:42:38.064541+00:00",
+    "last_started_at": "2026-12-14T16:42:38.064541+00:00",
+    "last_finished_at": "2026-12-14T16:42:38.064541+00:00",
+    "last_success_at_utc": "2026-12-14T16:42:38.064541+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:video3": {
+    "task_id": "1222249944:video3",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:49:09.285569+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T16:49:09.285569+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "38f749967d48b451257013aa380ae0ce"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:49:09.285576+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:53:56.234861+00:00",
+    "updated_at_utc": "2026-12-14T16:49:09.285569+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:49:09.285569+00:00",
+    "last_started_at": "2026-12-14T16:49:09.285569+00:00",
+    "last_finished_at": "2026-12-14T16:49:09.285569+00:00",
+    "last_success_at_utc": "2026-12-14T16:49:09.285569+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:video4": {
+    "task_id": "1222249944:video4",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:55:01.100737+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T16:55:01.100737+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "2dc90fa920c1e9a87323c66a0f1e187b"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:55:01.100744+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:53:56.234867+00:00",
+    "updated_at_utc": "2026-12-14T16:55:01.100737+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:55:01.100737+00:00",
+    "last_started_at": "2026-12-14T16:55:01.100737+00:00",
+    "last_finished_at": "2026-12-14T16:55:01.100737+00:00",
+    "last_success_at_utc": "2026-12-14T16:55:01.100737+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249944:video5": {
+    "task_id": "1222249944:video5",
+    "chapter_id": "1222249944",
+    "title": "任务5.3 设计幻灯片并配置多媒体素材",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T16:58:50.043689+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T16:58:50.043689+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "62804c2a0f6eb8cf3a461068b5d73b6c"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:58:50.043695+00:00"
+    },
+    "created_at_utc": "2026-12-14T15:53:56.234873+00:00",
+    "updated_at_utc": "2026-12-14T16:58:50.043689+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T16:58:50.043689+00:00",
+    "last_started_at": "2026-12-14T16:58:50.043689+00:00",
+    "last_finished_at": "2026-12-14T16:58:50.043689+00:00",
+    "last_success_at_utc": "2026-12-14T16:58:50.043689+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 22,
+    "_cell_idx": 22,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249947": {
+    "task_id": "1222249947",
+    "chapter_id": "1222249947",
+    "title": "独立实践项目：公司汇报演示文稿",
+    "task_type": "video",
+    "status": "COMPLETED",
+    "priority": 0,
+    "attempt_count": 1,
+    "attempts": 1,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "SERVER_VERIFIED",
+      "verified_at_utc": "2026-12-14T17:09:50.414218+00:00",
+      "run_id": "49281430572",
+      "source_detail": "passed_object_ids=1"
+    },
+    "completion_evidence": {
+      "type": "SERVER_VERIFIED",
+      "source": "isPassed",
+      "run_id": "49281430572",
+      "observed_at_utc": "2026-12-14T17:09:50.414218+00:00",
+      "detail": "passed_object_ids=1",
+      "passed_object_ids": [
+        "8c36c034d5dcea4e2c9cba55a8d89374"
+      ]
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:09:50.414225+00:00"
+    },
+    "created_at_utc": "2026-12-14T16:22:58.994135+00:00",
+    "updated_at_utc": "2026-12-14T17:09:50.414218+00:00",
+    "last_run_id": "49281430572",
+    "last_run_at_utc": "2026-12-14T17:09:50.414218+00:00",
+    "last_started_at": "2026-12-14T17:09:50.414218+00:00",
+    "last_finished_at": "2026-12-14T17:09:50.414218+00:00",
+    "last_success_at_utc": "2026-12-14T17:09:50.414218+00:00",
+    "last_failure_at_utc": null,
+    "_ch_idx": 23,
+    "_cell_idx": 23,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249951": {
+    "task_id": "1222249951",
+    "chapter_id": "1222249951",
+    "title": "任务6.1 驾驭日常信息搜索技巧",
     "task_type": "video",
     "status": "DISCOVERED",
     "priority": 0,
@@ -2651,7 +4353,7 @@
       "type": "NONE",
       "source": "",
       "run_id": "",
-      "observed_at_utc": "2026-12-14T10:43:49.547580+00:00",
+      "observed_at_utc": "2026-12-14T16:33:11.180244+00:00",
       "detail": "",
       "passed_object_ids": []
     },
@@ -2660,18 +4362,568 @@
       "run_id": "",
       "detail": "",
       "consecutive_failures": 0,
-      "occurred_at_utc": "2026-12-14T10:43:49.547581+00:00"
+      "occurred_at_utc": "2026-12-14T16:33:11.180246+00:00"
     },
-    "created_at_utc": "2026-12-14T10:43:49.547582+00:00",
-    "updated_at_utc": "2026-12-14T10:43:49.547582+00:00",
+    "created_at_utc": "2026-12-14T16:33:11.180248+00:00",
+    "updated_at_utc": "2026-12-14T16:33:11.180248+00:00",
     "last_run_id": null,
     "last_run_at_utc": null,
     "last_started_at": null,
     "last_finished_at": null,
     "last_success_at_utc": null,
     "last_failure_at_utc": null,
-    "_ch_idx": 8,
-    "_cell_idx": 8,
+    "_ch_idx": 25,
+    "_cell_idx": 25,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249951:video2": {
+    "task_id": "1222249951:video2",
+    "chapter_id": "1222249951",
+    "title": "任务6.1 驾驭日常信息搜索技巧",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T16:33:11.180253+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:33:11.180254+00:00"
+    },
+    "created_at_utc": "2026-12-14T16:33:11.180256+00:00",
+    "updated_at_utc": "2026-12-14T16:33:11.180256+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 25,
+    "_cell_idx": 25,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249951:video3": {
+    "task_id": "1222249951:video3",
+    "chapter_id": "1222249951",
+    "title": "任务6.1 驾驭日常信息搜索技巧",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T16:33:11.180259+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T16:33:11.180260+00:00"
+    },
+    "created_at_utc": "2026-12-14T16:33:11.180261+00:00",
+    "updated_at_utc": "2026-12-14T16:33:11.180261+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 25,
+    "_cell_idx": 25,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249952": {
+    "task_id": "1222249952",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:01:16.022129+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:01:16.022131+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:01:16.022156+00:00",
+    "updated_at_utc": "2026-12-14T17:01:16.022156+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249952:video2": {
+    "task_id": "1222249952:video2",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:01:16.022162+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:01:16.022164+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:01:16.022165+00:00",
+    "updated_at_utc": "2026-12-14T17:01:16.022165+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249952:video3": {
+    "task_id": "1222249952:video3",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:01:16.022169+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:01:16.022170+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:01:16.022171+00:00",
+    "updated_at_utc": "2026-12-14T17:01:16.022171+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249952:video4": {
+    "task_id": "1222249952:video4",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:01:16.022174+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:01:16.022176+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:01:16.022177+00:00",
+    "updated_at_utc": "2026-12-14T17:01:16.022177+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249952:video5": {
+    "task_id": "1222249952:video5",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:01:16.022180+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:01:16.022182+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:01:16.022183+00:00",
+    "updated_at_utc": "2026-12-14T17:01:16.022183+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249952:video6": {
+    "task_id": "1222249952:video6",
+    "chapter_id": "1222249952",
+    "title": "任务6.2 学会学术资源检索及整理",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:01:16.022186+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:01:16.022187+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:01:16.022188+00:00",
+    "updated_at_utc": "2026-12-14T17:01:16.022188+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 26,
+    "_cell_idx": 26,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249956": {
+    "task_id": "1222249956",
+    "chapter_id": "1222249956",
+    "title": "任务6.3 筑牢信息安全防护屏障",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:12:07.292070+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:12:07.292073+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:12:07.292075+00:00",
+    "updated_at_utc": "2026-12-14T17:12:07.292075+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 27,
+    "_cell_idx": 27,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249956:video2": {
+    "task_id": "1222249956:video2",
+    "chapter_id": "1222249956",
+    "title": "任务6.3 筑牢信息安全防护屏障",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:12:07.292080+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:12:07.292081+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:12:07.292082+00:00",
+    "updated_at_utc": "2026-12-14T17:12:07.292082+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 27,
+    "_cell_idx": 27,
+    "rollback_count": 0,
+    "last_rollback_at_utc": ""
+  },
+  "1222249956:video3": {
+    "task_id": "1222249956:video3",
+    "chapter_id": "1222249956",
+    "title": "任务6.3 筑牢信息安全防护屏障",
+    "task_type": "video",
+    "status": "DISCOVERED",
+    "priority": 0,
+    "attempt_count": 0,
+    "attempts": 0,
+    "consecutive_failures": 0,
+    "max_attempts": 3,
+    "lease": {
+      "run_id": null,
+      "started_at_utc": null,
+      "expires_at_utc": null
+    },
+    "verification": {
+      "level": "NONE",
+      "verified_at_utc": null,
+      "run_id": null,
+      "source_detail": ""
+    },
+    "completion_evidence": {
+      "type": "NONE",
+      "source": "",
+      "run_id": "",
+      "observed_at_utc": "2026-12-14T17:12:07.292085+00:00",
+      "detail": "",
+      "passed_object_ids": []
+    },
+    "failure": {
+      "stage": "",
+      "run_id": "",
+      "detail": "",
+      "consecutive_failures": 0,
+      "occurred_at_utc": "2026-12-14T17:12:07.292087+00:00"
+    },
+    "created_at_utc": "2026-12-14T17:12:07.292088+00:00",
+    "updated_at_utc": "2026-12-14T17:12:07.292088+00:00",
+    "last_run_id": null,
+    "last_run_at_utc": null,
+    "last_started_at": null,
+    "last_finished_at": null,
+    "last_success_at_utc": null,
+    "last_failure_at_utc": null,
+    "_ch_idx": 27,
+    "_cell_idx": 27,
     "rollback_count": 0,
     "last_rollback_at_utc": ""
   }

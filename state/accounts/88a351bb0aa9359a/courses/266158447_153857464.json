@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "status": "ACTIVE",
-  "run_count": 15,
-  "success_count": 13,
-  "failure_count": 1,
+  "run_count": 53,
+  "success_count": 48,
+  "failure_count": 0,
   "course_identity": {
     "course_id": "266158447",
     "clazz_id": "153857464",
@@ -16,36 +16,14 @@
   "progress": {
     "completed": 0,
     "total": 35,
-    "last_completed_task": "1222249914",
-    "active_task": "1222249914"
+    "last_completed_task": "1222249947",
+    "active_task": null
   },
-  "last_run": "2026-12-14T11:21:52.852105+00:00",
-  "last_success": "2026-12-14T11:18:45.791794+00:00",
-  "last_failure": "2026-12-14T11:21:52.852105+00:00",
-  "last_completed_task": "1222249914",
-  "active_task": "1222249914",
+  "last_run": "2026-12-14T17:09:50.419127+00:00",
+  "last_success": "2026-12-14T17:09:50.419127+00:00",
+  "last_failure": "2026-12-14T16:13:03.002862+00:00",
+  "last_completed_task": "1222249947",
   "history": [
-    {
-      "run_at_utc": "2026-12-14T09:47:00.548686+00:00",
-      "timing_s": 310.6,
-      "passed": true,
-      "verdict": "PASS",
-      "chapter_id": "1222249865"
-    },
-    {
-      "run_at_utc": "2026-12-14T09:54:59.710132+00:00",
-      "timing_s": 366.2,
-      "passed": true,
-      "verdict": "PASS",
-      "chapter_id": "1222249865"
-    },
-    {
-      "run_at_utc": "2026-12-14T10:03:25.106530+00:00",
-      "timing_s": 320.7,
-      "passed": true,
-      "verdict": "PASS",
-      "chapter_id": "1222249868"
-    },
     {
       "run_at_utc": "2026-12-14T10:11:20.421526+00:00",
       "timing_s": 362.1,
@@ -129,18 +107,284 @@
       "passed": false,
       "verdict": "FAIL",
       "chapter_id": "1222249914"
+    },
+    {
+      "run_at_utc": "2026-12-14T12:09:35.139952+00:00",
+      "timing_s": 320.3,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249900"
+    },
+    {
+      "run_at_utc": "2026-12-14T12:16:46.893163+00:00",
+      "timing_s": 329.8,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249900"
+    },
+    {
+      "run_at_utc": "2026-12-14T12:22:12.666067+00:00",
+      "timing_s": 163.0,
+      "passed": false,
+      "verdict": "DEGRADED",
+      "chapter_id": "1222249914"
+    },
+    {
+      "run_at_utc": "2026-12-14T12:27:22.980321+00:00",
+      "timing_s": 207.9,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249920"
+    },
+    {
+      "run_at_utc": "2026-12-14T12:31:05.368449+00:00",
+      "timing_s": 121.0,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249920"
+    },
+    {
+      "run_at_utc": "2026-12-14T12:46:09.399791+00:00",
+      "timing_s": 770.3,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249920"
+    },
+    {
+      "run_at_utc": "2026-12-14T12:53:53.217112+00:00",
+      "timing_s": 324.4,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249923"
+    },
+    {
+      "run_at_utc": "2026-12-14T13:01:00.984623+00:00",
+      "timing_s": 314.5,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249923"
+    },
+    {
+      "run_at_utc": "2026-12-14T13:11:30.941877+00:00",
+      "timing_s": 516.7,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249923"
+    },
+    {
+      "run_at_utc": "2026-12-14T13:22:00.244461+00:00",
+      "timing_s": 511.4,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249925"
+    },
+    {
+      "run_at_utc": "2026-12-14T13:29:56.237779+00:00",
+      "timing_s": 318.3,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249925"
+    },
+    {
+      "run_at_utc": "2026-12-14T13:38:15.628270+00:00",
+      "timing_s": 383.6,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249927"
+    },
+    {
+      "run_at_utc": "2026-12-14T13:44:31.705304+00:00",
+      "timing_s": 213.8,
+      "passed": false,
+      "verdict": "DEGRADED",
+      "chapter_id": "1222249927"
+    },
+    {
+      "run_at_utc": "2026-12-14T13:48:56.343320+00:00",
+      "timing_s": 74.5,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249927"
+    },
+    {
+      "run_at_utc": "2026-12-14T13:56:32.222216+00:00",
+      "timing_s": 347.4,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249929"
+    },
+    {
+      "run_at_utc": "2026-12-14T14:10:01.009552+00:00",
+      "timing_s": 642.7,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249934"
+    },
+    {
+      "run_at_utc": "2026-12-14T14:21:24.301617+00:00",
+      "timing_s": 478.1,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249934"
+    },
+    {
+      "run_at_utc": "2026-12-14T14:36:48.664329+00:00",
+      "timing_s": 765.3,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249934"
+    },
+    {
+      "run_at_utc": "2026-12-14T14:46:52.914060+00:00",
+      "timing_s": 437.1,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249934"
+    },
+    {
+      "run_at_utc": "2026-12-14T15:00:30.034219+00:00",
+      "timing_s": 696.1,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249935"
+    },
+    {
+      "run_at_utc": "2026-12-14T15:09:37.695693+00:00",
+      "timing_s": 380.8,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249935"
+    },
+    {
+      "run_at_utc": "2026-12-14T15:20:08.163162+00:00",
+      "timing_s": 431.0,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249935"
+    },
+    {
+      "run_at_utc": "2026-12-14T15:25:23.400294+00:00",
+      "timing_s": 154.9,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249935"
+    },
+    {
+      "run_at_utc": "2026-12-14T15:31:50.308234+00:00",
+      "timing_s": 273.9,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249937"
+    },
+    {
+      "run_at_utc": "2026-12-14T15:38:07.690700+00:00",
+      "timing_s": 199.4,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249937"
+    },
+    {
+      "run_at_utc": "2026-12-14T15:43:54.375872+00:00",
+      "timing_s": 183.2,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249938"
+    },
+    {
+      "run_at_utc": "2026-12-14T15:51:13.873930+00:00",
+      "timing_s": 301.4,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249941"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:00:11.177818+00:00",
+      "timing_s": 374.8,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249941"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:10:00.869074+00:00",
+      "timing_s": 468.8,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249941"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:13:03.002862+00:00",
+      "timing_s": 64.7,
+      "passed": false,
+      "verdict": "DEGRADED",
+      "chapter_id": "1222249941"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:20:35.218035+00:00",
+      "timing_s": 334.1,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249943"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:30:22.017051+00:00",
+      "timing_s": 442.9,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249943"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:37:37.485663+00:00",
+      "timing_s": 266.2,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249944"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:42:38.068207+00:00",
+      "timing_s": 188.4,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249944"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:49:09.289227+00:00",
+      "timing_s": 280.4,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249944"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:55:01.104281+00:00",
+      "timing_s": 240.6,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249944"
+    },
+    {
+      "run_at_utc": "2026-12-14T16:58:50.047013+00:00",
+      "timing_s": 118.4,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249944"
+    },
+    {
+      "run_at_utc": "2026-12-14T17:09:50.419127+00:00",
+      "timing_s": 514.3,
+      "passed": true,
+      "verdict": "PASS",
+      "chapter_id": "1222249947"
     }
   ],
   "scheduler": {
-    "last_scheduled_at": "2026-12-14T11:21:52.930873+00:00",
-    "last_started_at": "2026-12-14T11:21:52.930873+00:00",
-    "last_finished_at": "2026-12-14T11:21:52.931122+00:00",
+    "last_scheduled_at": "2026-12-14T17:12:07.301952+00:00",
+    "last_started_at": "2026-12-14T17:12:07.301952+00:00",
+    "last_finished_at": "2026-12-14T17:12:07.302210+00:00",
     "last_result": "FAILED",
-    "last_run_id": "49256308924",
+    "last_run_id": "49281430572",
     "last_trigger": "manual",
-    "consecutive_failures": 1,
-    "execution_id": "49256308924",
-    "attempt": 1,
+    "consecutive_failures": 2,
+    "execution_id": "49281430572",
+    "attempt": 2,
     "blocked_since": null,
     "blocked_hits": 0,
     "blocked_retry_interval": 0
