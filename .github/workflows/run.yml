@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "操作模式: initialize/run/scheduler/watch/switch/bootstrap/probe"
+        description: "操作模式: initialize/run/scheduler/watch/switch/bootstrap/probe/diag_doc"
         required: false
         default: "watch"
         type: choice
@@ -31,6 +31,11 @@ on:
           - switch
           - bootstrap
           - probe
+          - diag_doc
+          - diag_doc2
+          - diag_doc3
+          - diag_doc4
+          - do_other
       course_url:
         description: "学习通课程/章节 studentstudy URL"
         required: false
@@ -115,11 +120,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          # 2026-12-15: 不再用 GH_PAT（同源仓库修复）：checkout 的 persist-credentials
-          # 会覆盖 push URL 凭证，GH_PAT 若只有 Actions:write 而缺 Contents:write，
-          # push 被 403（实测：Permission denied to ddjddjxgb-cpu，pull 却成功）。
-          # 仓库 token + permissions: contents: write 足够读写 state；
-          # GH_PAT 只留给 Auto-trigger 调 workflow_dispatch。
+          # 2026-12-15: 不再用 GH_PAT。checkout 默认 persist-credentials 会把 token
+          # 写进 .git/config 的 http.extraheader，优先级高于 push URL 里的凭证 ——
+          # GH_PAT 若只有 Actions:write 而无 Contents:write，push 被 403 拒绝
+          # （实测日志：remote: Permission ... denied to ddjddjxgb-cpu，
+          #  但同一轮的 pull 成功，证明是写权限不足而非网络）。
+          # 仓库 token + permissions: contents: write 已足够读写 state；
+          # GH_PAT 只保留给 Auto-trigger 调 workflow_dispatch（只需 Actions:write）。
           token: ${{ github.token }}
 
       - name: Set up Python
@@ -185,6 +192,86 @@ jobs:
           echo ">> python app/probe_catalog.py $ARGS"
           eval "python app/probe_catalog.py $ARGS"
           echo "probe-complete"
+
+      # ── Diag PDF/quiz DOM（只读）: dump PDF 查看 / 选择题任务点结构 ──────
+      # 供「PDF 滚动到底 + 选择题提交」执行器开发使用；不改 state、不点击、不提交。
+      - name: Diag PDF/quiz DOM
+        if: github.event.inputs.action == 'diag_doc'
+        continue-on-error: true
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 -ac &
+          export DISPLAY=:99
+          sleep 2
+          if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
+          CH="$GHA_CHAPTER"
+          if [ -z "$CH" ]; then CH="1222249956"; fi
+          echo ">> python tools/diag_pdf_quiz.py --chapter $CH --max-num 8"
+          python tools/diag_pdf_quiz.py --course-url "$COURSE_URL" --chapter "$CH" --max-num 8
+          echo "diag-doc-complete"
+
+      # ── Diag2: PDF 加载后内部结构 + 测验(doHomeWorkNew) 题目/选项/提交（只读）──
+      - name: Diag2 PDF/quiz detail
+        if: github.event.inputs.action == 'diag_doc2'
+        continue-on-error: true
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 -ac &
+          export DISPLAY=:99
+          sleep 2
+          if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
+          CH="$GHA_CHAPTER"
+          if [ -z "$CH" ]; then CH="1222249956"; fi
+          echo ">> python tools/diag_pdf_quiz2.py --chapter $CH"
+          python tools/diag_pdf_quiz2.py --course-url "$COURSE_URL" --chapter "$CH"
+          echo "diag-doc2-complete"
+
+      # ── Diag3: PDF 内层 screen/file 滚动结构 + 测验全部可点元素（只读）──
+      - name: Diag3 screen/file and clickable
+        if: github.event.inputs.action == 'diag_doc3'
+        continue-on-error: true
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 -ac &
+          export DISPLAY=:99
+          sleep 2
+          if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
+          CH="$GHA_CHAPTER"
+          if [ -z "$CH" ]; then CH="1222249956"; fi
+          echo ">> python tools/diag_pdf_quiz3.py --chapter $CH"
+          python tools/diag_pdf_quiz3.py --course-url "$COURSE_URL" --chapter "$CH"
+          echo "diag-doc3-complete"
+
+      # ── Diag4: num=2 所有 frame URL / pdf/index 内 iframe 属性（只读）──
+      - name: Diag4 frames and iframe attrs
+        if: github.event.inputs.action == 'diag_doc4'
+        continue-on-error: true
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 -ac &
+          export DISPLAY=:99
+          sleep 2
+          if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
+          CH="$GHA_CHAPTER"
+          if [ -z "$CH" ]; then CH="1222249956"; fi
+          echo ">> python tools/diag_pdf_quiz4.py --chapter $CH"
+          python tools/diag_pdf_quiz4.py --course-url "$COURSE_URL" --chapter "$CH"
+          echo "diag-doc4-complete"
+
+      # ── do_other: 处理非视频任务点（PDF 滚动到底 + 选择题全选 A 提交）──
+      # 结构依据 tools/diag_pdf_quiz*.py 实测；不点 Save temporarily。
+      - name: Do other tasks (PDF + quiz)
+        if: github.event.inputs.action == 'do_other'
+        continue-on-error: true
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 -ac &
+          export DISPLAY=:99
+          sleep 2
+          if [ -n "$COURSE_URL_SECRET" ]; then export COURSE_URL="$COURSE_URL_SECRET"; fi
+          if [ -n "$GHA_CHAPTER" ]; then
+            echo ">> python scripts/do_other_tasks.py --chapter $GHA_CHAPTER"
+            python scripts/do_other_tasks.py --course-url "$COURSE_URL" --chapter "$GHA_CHAPTER"
+          else
+            echo ">> python scripts/do_other_tasks.py --all"
+            python scripts/do_other_tasks.py --course-url "$COURSE_URL" --all
+          fi
+          echo "do-other-complete"
 
       # ── Bootstrap 模式: 账号首次进该课程，从服务端真源材料化 + 写 progress（P0-3）──
       # 轻量自检：不开完整 scheduler，只做一次服务端材料化并打印 server_completed/任务数。
@@ -445,6 +532,10 @@ jobs:
                   _c = "1"
               print(_c, end="")
               sys.exit(0)
+          if os.environ.get("GHA_ACTION") in ("diag_doc", "diag_doc2", "diag_doc3", "diag_doc4", "do_other"):
+              # 诊断模式不产出 result.json；按步骤结论（continue-on-error 不影响）判 0
+              print("0", end="")
+              sys.exit(0)
           files = glob.glob('./evidence/result*.json') + glob.glob('./evidence/run_*.json')
           if not files:
               print("1", end="")
@@ -479,8 +570,9 @@ jobs:
       # 用 secrets.GH_PAT 调 workflow_dispatch API 接链：result == NOOP 表示无待办，
       # 链条自然终止；PAT 缺失时静默跳过（exit 0，不影响 job 结论）。
       - name: Auto-trigger next round
-        # 2026-12-15 加 commit_state 保护：Commit 失败时继续触发会形成空转死循环
-        # （源仓库实测 10:02–11:02 连续 9 轮，账本不动）。
+        # 2026-12-15 加 commit_state 保护：Commit 失败（如 push 403）时若继续触发，
+        # 会形成「每轮 scheduler 成功 → state 推不上去 → 又触发下一轮」的空转死循环
+        # （实测 12-15 10:02–11:02 连续 9 轮，账本停在 64 不动）。
         if: always() && steps.commit_state.outcome == 'success' && (github.event.inputs.action == 'scheduler' || github.event.schedule)
         env:
           GH_PAT: ${{ secrets.GH_PAT }}
